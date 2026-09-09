@@ -1,0 +1,13 @@
+# Dependencias do modulo de Pesquisa Operacional da Academia Vertice Fit
+#
+# A resolucao usa scipy.optimize.milp, introduzido no SciPy 1.9, que expoe o
+# solver de programacao inteira mista HiGHS ja embarcado na biblioteca. A opcao
+# por ele em vez de um pacote de modelagem dedicado e deliberada: evita uma
+# dependencia adicional para um modelo desta dimensao e mantem o ambiente
+# identico ao da Disciplina 2, que ja carrega SciPy.
+
+numpy>=1.24.0
+scipy>=1.9.0
+
+# Suite de testes
+pytest>=7.0.0

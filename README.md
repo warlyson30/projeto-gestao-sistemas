@@ -47,10 +47,12 @@ O grupo utilizará:
 | Gestão de Projetos | Planejar e documentar formalmente a iniciativa | Não publicada |
 | Análise de Dados (Python) | Identificar os fatores ligados ao churn a partir de dados de frequência e uso dos alunos | [`disciplina-2-analise-de-dados/`](disciplina-2-analise-de-dados) |
 | Segurança da Informação | Mapear riscos e adequar o tratamento de dados pessoais e de saúde à LGPD | Não publicada |
-| Pesquisa Operacional | Maximizar o lucro na alocação de horários e instrutores e minimizar o custo de reposição junto aos fornecedores | Não publicada |
+| Pesquisa Operacional | Maximizar o lucro na alocação de horários e instrutores e minimizar o custo de reposição junto aos fornecedores | [`disciplina-4-pesquisa-operacional/`](disciplina-4-pesquisa-operacional) |
 
-Cada diretório de entrega é autocontido: código, dados, relatórios e instruções
-de execução próprios, sem dependência entre disciplinas.
+Cada diretório de entrega é autocontido em execução: código, dados, relatórios e
+instruções próprios, sem importação de código entre disciplinas. A Disciplina 4
+consome os indicadores publicados pela Disciplina 2 como parâmetros declarados
+em seu próprio arquivo de cenário, e não por acoplamento de módulos.
 
 ## Disciplina 2: Análise de Dados
 
@@ -72,6 +74,31 @@ Execução no Google Colab, sem instalação local e sem envio manual de arquivo
 A primeira célula do notebook obtém o repositório e prepara o ambiente:
 
 [Abrir `D2_Analise_Dados.ipynb` no Colab](https://colab.research.google.com/github/warlyson30/projeto-gestao-sistemas/blob/main/disciplina-2-analise-de-dados/notebooks/D2_Analise_Dados.ipynb)
+
+## Disciplina 4: Pesquisa Operacional
+
+Cenário econômico da rede construído sobre os indicadores apurados na
+Disciplina 2, e dois modelos de programação linear inteira resolvidos sobre
+ele: um de maximização, que aloca a grade de aulas coletivas e o banco de horas
+de instrutores, e um de minimização, que distribui a compra mensal de
+suplementos entre fornecedores. Inclui análise de sensibilidade, preços de
+sombra e comparação entre três estados econômicos. Documentação completa em
+[`disciplina-4-pesquisa-operacional/README.md`](disciplina-4-pesquisa-operacional/README.md).
+
+Entregas principais:
+
+- [Cenário econômico](disciplina-4-pesquisa-operacional/reports/cenario_economico.md)
+- [Resultado da otimização](disciplina-4-pesquisa-operacional/reports/resultado_otimizacao.md)
+
+Execução local:
+
+```bash
+cd disciplina-4-pesquisa-operacional
+pip install -r requirements.txt
+python main.py
+```
+
+[Abrir `D4_Pesquisa_Operacional.ipynb` no Colab](https://colab.research.google.com/github/warlyson30/projeto-gestao-sistemas/blob/main/disciplina-4-pesquisa-operacional/notebooks/D4_Pesquisa_Operacional.ipynb)
 
 ## Licença
 

@@ -1,0 +1,8 @@
+# As regras genericas de Python, ambientes virtuais, caches de ferramentas e
+# arquivos de editor estao no .gitignore da raiz do repositorio e ja valem
+# para este diretorio. Aqui ficam apenas as regras proprias da entrega.
+
+# Logs de execucao, regenerados a cada run.
+logs/*.log
+logs/*.log.*
+!logs/.gitkeep
