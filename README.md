@@ -7,16 +7,11 @@ de processos operacionais.
 
 Projeto em Gestão de Sistemas Computacionais.
 
-## Integrantes
+## Equipe
 
-| Nome completo | RA |
-|---------------|----|
-| Lucas Ferreira Mamede | |
-| Luana Mariana Lopes Bomfim | |
-| Warlyson Machado de Araujo | |
-| Gustavo Prota da Silva Barbosa | |
-| Andrielly Campos da Silva | |
-| Henryque Gomes Moura Cunha | |
+Projeto desenvolvido por um grupo de 6 integrantes. Conforme a norma de
+privacidade da disciplina, a identificação nominal do grupo consta apenas no
+Documento Final entregue ao professor, e não neste repositório.
 
 ## Empresa
 
