@@ -41,7 +41,7 @@ O grupo utilizará:
 |------------|------------------|---------------------------|
 | Gestão de Projetos | Planejar e documentar formalmente a iniciativa | Não publicada |
 | Análise de Dados (Python) | Identificar os fatores ligados ao churn a partir de dados de frequência e uso dos alunos | [`disciplina-2-analise-de-dados/`](disciplina-2-analise-de-dados) |
-| Segurança da Informação | Mapear riscos e adequar o tratamento de dados pessoais e de saúde à LGPD | Não publicada |
+| Segurança da Informação | Mapear riscos e adequar o tratamento de dados pessoais e de saúde à LGPD | [`disciplina-3-seguranca-da-informacao/`](disciplina-3-seguranca-da-informacao) |
 | Pesquisa Operacional | Maximizar o lucro na alocação de horários e instrutores e minimizar o custo de reposição junto aos fornecedores | [`disciplina-4-pesquisa-operacional/`](disciplina-4-pesquisa-operacional) |
 
 Cada diretório de entrega é autocontido em execução: código, dados, relatórios e
@@ -69,6 +69,25 @@ Execução no Google Colab, sem instalação local e sem envio manual de arquivo
 A primeira célula do notebook obtém o repositório e prepara o ambiente:
 
 [Abrir `D2_Analise_Dados.ipynb` no Colab](https://colab.research.google.com/github/warlyson30/projeto-gestao-sistemas/blob/main/disciplina-2-analise-de-dados/notebooks/D2_Analise_Dados.ipynb)
+
+## Disciplina 3: Segurança da Informação
+
+Estudo de Segurança da Informação sobre a arquitetura descrita neste
+repositório, na perspectiva da equipe de Blue Team e SecOps do projeto: 20
+ameaças classificadas pela Matriz GUT a partir do OWASP Top 10:2021 e do
+catálogo CVE/NVD, 20 políticas de Identidade e Acesso sob o princípio de
+Confiança Zero, e um Registro das Atividades de Tratamento com 21 itens
+associados à LGPD. Documentação completa em
+[`disciplina-3-seguranca-da-informacao/README.md`](disciplina-3-seguranca-da-informacao/README.md).
+
+A maior nota da Matriz GUT, 125, ficou com o Controle de Acesso Quebrado
+(A01:2021) no painel administrativo, tratado com RBAC verificado no servidor a
+cada requisição. As políticas e o RoPA deste módulo são a base de proteção de
+dados que a Disciplina 4 respeita ao otimizar horários, instrutores e estoque.
+
+Entrega principal:
+
+- [Documento da Disciplina 3, versão pública](disciplina-3-seguranca-da-informacao/disciplina-3-seguranca-da-informacao-versao-publica.pdf)
 
 ## Disciplina 4: Pesquisa Operacional
 
