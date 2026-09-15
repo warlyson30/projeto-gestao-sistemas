@@ -6,8 +6,12 @@
 # dependencia adicional para um modelo desta dimensao e mantem o ambiente
 # identico ao da Disciplina 2, que ja carrega SciPy.
 
-numpy>=1.24.0
-scipy>=1.9.0
+numpy==2.5.3
+scipy==1.18.1
 
 # Suite de testes
 pytest>=7.0.0
+
+# Versoes fixas, e nao faixas: a solucao de um problema inteiro pode variar
+# entre versoes do HiGHS, tanto por otimo alternativo quanto por tolerancia de
+# otimalidade. Fixar garante que os numeros dos relatorios sejam reproduziveis.

@@ -356,13 +356,13 @@ Valores mensais, ja incorporando a solucao otima dos dois modelos.
 | **Receita total** | **R$ 146.692,61** | **R$ 156.055,97** | **R$ 170.413,12** |
 | Custos fixos de estrutura | R$ 111.300,00 | R$ 106.000,00 | R$ 110.240,00 |
 | Custo de reposicao da loja | R$ 13.604,62 | R$ 14.473,00 | R$ 15.503,48 |
-| Custo direto da grade | R$ 14.263,63 | R$ 13.245,47 | R$ 13.882,91 |
+| Custo direto da grade | R$ 14.263,63 | R$ 13.245,47 | R$ 13.756,93 |
 | Taxa de meio de pagamento | R$ 4.254,09 | R$ 4.525,62 | R$ 4.941,98 |
 | Marketing de retencao | R$ 3.800,00 | R$ 3.800,00 | R$ 3.800,00 |
-| **Custo total** | **R$ 147.222,34** | **R$ 142.044,09** | **R$ 148.368,37** |
-| **Resultado operacional** | **R$ -529,73** | **R$ 14.011,88** | **R$ 22.044,75** |
-| Margem operacional | -0,36% | 8,98% | 12,94% |
-| Projecao anual | R$ -6.356,76 | R$ 168.142,56 | R$ 264.537,00 |
+| **Custo total** | **R$ 147.222,34** | **R$ 142.044,09** | **R$ 148.242,39** |
+| **Resultado operacional** | **R$ -529,73** | **R$ 14.011,88** | **R$ 22.170,73** |
+| Margem operacional | -0,36% | 8,98% | 13,01% |
+| Projecao anual | R$ -6.356,76 | R$ 168.142,56 | R$ 266.048,76 |
 
 A leitura mais importante da tabela nao esta no cenario otimista, esta no
 pessimista. Uma perda de 6% da carteira, plenamente compativel com o churn de

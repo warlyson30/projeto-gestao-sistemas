@@ -6,3 +6,6 @@
 logs/*.log
 logs/*.log.*
 !logs/.gitkeep
+
+# Saida gerada por main.py a cada execucao.
+reports/resultado_otimizacao.json

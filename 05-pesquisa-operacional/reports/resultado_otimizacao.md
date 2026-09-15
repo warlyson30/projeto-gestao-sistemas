@@ -3,6 +3,9 @@
 **Projeto:** Academia Vertice Fit. Disciplina 4, Pesquisa Operacional
 **Cenario:** ver `cenario_economico.md`
 **Mes de referencia:** janeiro de 2026
+**Ambiente de referencia:** Python 3.12 com SciPy 1.18.1, versoes fixadas em
+`requirements.txt`. Todos os numeros deste relatorio sao reproduzidos por
+`python main.py` e travados na suite de testes.
 
 ## 1. Modelo A: grade de aulas coletivas, cenario base
 
@@ -14,10 +17,16 @@ Banco de horas: 44 horas contratadas, **44 utilizadas**, folga zero
 
 | Unidade | B1, manha | B2, intermediario | B3, pico | Total |
 |---------|-----------|-------------------|----------|-------|
-| Zona Leste | Funcional 4, Spinning 2, Yoga 1 | Funcional 1 | Funcional 6, Spinning 3, Yoga 3, Crossfit 1 | 21 |
+| Zona Leste | Funcional 4, Spinning 2 | Funcional 1 | Funcional 6, Spinning 3, Yoga 3, Crossfit 1 | 20 |
 | Zona Oeste | Funcional 3, Spinning 1 | Funcional 1 | Funcional 4, Spinning 2, Yoga 2, Crossfit 1 | 14 |
-| Centro | Funcional 1, Spinning 1 | Funcional 1 | Funcional 3, Spinning 1, Yoga 1, Crossfit 1 | 9 |
+| Centro | Funcional 1, Spinning 1, Yoga 1 | Funcional 1 | Funcional 3, Spinning 1, Yoga 1, Crossfit 1 | 10 |
 | **Rede** | **13** | **3** | **28** | **44** |
+
+O rateio entre unidades nao e unico. Zona Leste e Centro podem trocar entre si a
+turma de Yoga da manha sem alterar a margem otima, porque a celula tem o mesmo
+coeficiente nas duas unidades e ambas tem folga de demanda e de sala. O que a
+otimalidade determina, e que se mantem em qualquer solucao otima, e o total da
+rede, a distribuicao por faixa e a distribuicao por modalidade.
 
 | Modalidade | Turmas alocadas | Teto de instrutores | Folga |
 |------------|-----------------|---------------------|-------|
@@ -73,13 +82,14 @@ levar a mesa de negociacao.
 | 46 | Yoga, manha | R$ 38,32 | R$ 3.125,00 |
 | 47 | Yoga, manha | R$ 38,32 | R$ 3.163,32 |
 | 48 a 54 | Crossfit, pico | R$ 32,64 por hora | R$ 3.391,80 |
-| 55 em diante | Crossfit, manha | R$ -0,16 | decrescente |
+| 55 em diante | nenhuma turma entra | R$ 0,00 | R$ 3.391,80, estavel |
 
 **Banco de horas economicamente justificado: 54 horas por semana.** Ampliar o
 contrato de 44 para 54 horas eleva a margem de contribuicao em R$ 343,44 por
-semana, equivalentes a R$ 1.487,09 por mes e R$ 17.845,08 por ano. A partir da
-55a hora o modelo passa a alocar turmas de margem negativa apenas para consumir
-o recurso, e a ampliacao deixa de se pagar.
+semana, equivalentes a R$ 1.487,09 por mes e R$ 17.845,08 por ano. Da 55a hora
+em diante a margem estaciona em R$ 3.391,80: esgotadas as celulas de margem
+positiva com demanda disponivel, o otimo deixa a hora adicional ociosa em vez de
+abrir turma que destroi valor. A ampliacao alem de 54 horas nao se paga.
 
 Este e o resultado de maior aplicabilidade imediata do estudo, porque a decisao
 correspondente esta inteiramente sob controle da empresa e nao depende de
@@ -218,14 +228,14 @@ acidente de capacidade.
 | Grandeza | Pessimista | Base | Otimista |
 |----------|-----------|------|----------|
 | Turmas alocadas | 44 | 44 | 44 |
-| Margem de contribuicao semanal | R$ 2.446,68 | R$ 3.048,36 | R$ 3.531,11 |
-| Margem de contribuicao mensal | R$ 10.594,12 | R$ 13.199,40 | R$ 15.289,71 |
-| Custo direto mensal da grade | R$ 14.263,63 | R$ 13.245,47 | R$ 13.882,91 |
+| Margem de contribuicao semanal | R$ 2.446,68 | R$ 3.048,36 | R$ 3.607,56 |
+| Margem de contribuicao mensal | R$ 10.594,12 | R$ 13.199,40 | R$ 15.620,73 |
+| Custo direto mensal da grade | R$ 14.263,63 | R$ 13.245,47 | R$ 13.756,93 |
 | Turmas no horario intermediario | 3, margem de R$ -20,27 cada | 3, margem de R$ -7,10 cada | 3, margem de R$ 1,89 cada |
 | Custo minimo de reposicao | R$ 14.473,00 | R$ 14.473,00 | R$ 14.907,19 |
-| Resultado operacional mensal | R$ -529,73 | R$ 14.011,88 | R$ 22.044,75 |
-| Margem operacional | -0,36% | 8,98% | 12,94% |
-| Resultado anual projetado | R$ -6.356,76 | R$ 168.142,56 | R$ 264.537,00 |
+| Resultado operacional mensal | R$ -529,73 | R$ 14.011,88 | R$ 22.170,73 |
+| Margem operacional | -0,36% | 8,98% | 13,01% |
+| Resultado anual projetado | R$ -6.356,76 | R$ 168.142,56 | R$ 266.048,76 |
 
 Tres observacoes sobre a comparacao.
 
