@@ -11,7 +11,7 @@ Disciplina 3 do Projeto em Gestao de Sistemas Computacionais.
 
 | Entrega | Onde | Conteudo |
 |---------|------|----------|
-| Documento completo | `disciplina-3-seguranca-da-informacao-versao-publica.pdf` | Metodologia, os tres quadros, analise critica e referencias |
+| Documento completo | `seguranca-da-informacao-versao-publica.pdf` | Metodologia, os tres quadros, analise critica e referencias |
 | Matriz GUT | Secao 3.1 do documento | 20 ameacas classificadas por Gravidade, Urgencia e Tendencia |
 | Politicas de IAM | Secao 3.2 do documento | 20 politicas de autenticacao e autorizacao sob Zero Trust |
 | RoPA | Secao 3.3 do documento | 21 atividades de tratamento com base legal e direitos do titular |
@@ -38,7 +38,7 @@ da Lei 13.709/2018 e as orientacoes da ANPD.
 As ameacas nao sao genericas: cada uma aponta para uma funcionalidade real do
 sistema. O contrato de dados do pipeline da Disciplina 2, o `SCHEMA_ESPERADO`
 definido em
-[`disciplina-2-analise-de-dados/src/etl/extract.py`](../disciplina-2-analise-de-dados/src/etl/extract.py),
+[`03-analise-de-dados/src/etl/extract.py`](../03-analise-de-dados/src/etl/extract.py),
 e a fonte dos campos pessoais registrados no RoPA, entre eles
 `data_cancelamento`, `valor_mensalidade`, `frequencia_semanal` e
 `checkins_app_mes`.
@@ -86,3 +86,20 @@ terceiros.
 - MITRE CORPORATION. CVE, Common Vulnerabilities and Exposures.
 - NIST. Cybersecurity Framework (CSF) 2.0. Gaithersburg, 2024.
 - OWASP FOUNDATION. OWASP Top 10:2021.
+
+## Correspondencia com os artefatos previstos
+
+A orientacao de organizacao do repositorio nomeia quatro artefatos para esta
+pasta. Tres deles estao contemplados dentro do documento publicado, e um ainda
+nao foi produzido:
+
+| Artefato previsto | Onde esta nesta entrega |
+|-------------------|-------------------------|
+| `inventario-de-ativos` | Componentes do sistema mapeados na Secao 2 e na coluna "Componente afetado" do Quadro 1 |
+| `matriz-de-riscos` | Quadro 1, Matriz GUT com 20 ameacas ordenadas por Gravidade, Urgencia e Tendencia |
+| `controles-e-politicas` | Quadro 2, 20 politicas de IAM, e Quadro 3, o RoPA com 21 atividades de tratamento |
+| `plano-de-resposta` | Nao produzido. O documento trata prevencao e conformidade; o plano de resposta a incidentes continua pendente |
+
+Os tres primeiros estao em formato de documento, e nao em planilha. Se a
+disciplina exigir os modelos editaveis em planilha, eles devem ser extraidos
+dos quadros do documento e publicados nesta mesma pasta.

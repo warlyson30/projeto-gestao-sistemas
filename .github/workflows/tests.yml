@@ -2,9 +2,9 @@ name: testes
 
 on:
   push:
-    branches: [main]
+    branches: [main, main2]
   pull_request:
-    branches: [main]
+    branches: [main, main2]
 
 jobs:
   pytest:
@@ -15,9 +15,9 @@ jobs:
       matrix:
         include:
           - nome: Disciplina 2
-            diretorio: disciplina-2-analise-de-dados
+            diretorio: 03-analise-de-dados
           - nome: Disciplina 4
-            diretorio: disciplina-4-pesquisa-operacional
+            diretorio: 05-pesquisa-operacional
     defaults:
       run:
         working-directory: ${{ matrix.diretorio }}

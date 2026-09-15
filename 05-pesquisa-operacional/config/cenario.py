@@ -14,7 +14,7 @@ separados permite reexecutar o estudo com o cenario novo sem tocar no modelo, e
 permite auditar de onde veio cada numero sem ler o codigo de modelagem.
 
 Toda grandeza cuja origem e "D2" foi extraida dos relatorios da Disciplina 2,
-em disciplina-2-analise-de-dados/reports/. Toda grandeza cuja origem e
+em 03-analise-de-dados/reports/. Toda grandeza cuja origem e
 "premissa" e estimativa declarada, sujeita a analise de sensibilidade.
 """
 

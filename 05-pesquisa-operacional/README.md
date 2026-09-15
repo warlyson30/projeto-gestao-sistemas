@@ -73,7 +73,7 @@ no cabecalho do respectivo modulo em `src/modelos/`.
 ## Arquitetura
 
 ```
-disciplina-4-pesquisa-operacional/
+05-pesquisa-operacional/
 ├── config/
 │   └── cenario.py               Cenario economico: unica fonte dos coeficientes
 ├── src/

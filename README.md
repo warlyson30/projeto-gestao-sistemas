@@ -1,118 +1,120 @@
-# projeto-gestao-sistemas
+# Projeto de Gestão — Academia Vértice Fit
 
 [![testes](https://github.com/warlyson30/projeto-gestao-sistemas/actions/workflows/tests.yml/badge.svg)](https://github.com/warlyson30/projeto-gestao-sistemas/actions/workflows/tests.yml)
 
-Repositório oficial do projeto de Análise e Gestão de Sistemas para otimização
-de processos operacionais.
+Repositório oficial do Projeto em Gestão de Sistemas Computacionais, que integra
+quatro disciplinas em torno de um mesmo estudo de caso.
 
-Projeto em Gestão de Sistemas Computacionais.
+## Sobre o projeto
 
-## Equipe
+**Empresa:** Academia Vértice Fit, empresa fictícia do ramo de musculação e
+treinamento funcional, com três unidades: Zona Leste, Zona Oeste e Centro.
 
-Projeto desenvolvido por um grupo de 6 integrantes. Conforme a norma de
-privacidade da disciplina, a identificação nominal do grupo consta apenas no
-Documento Final entregue ao professor, e não neste repositório.
+**Sistema de gestão:** registra check-in, frequência e plano dos alunos, e
+controla o estoque de suplementos e equipamentos, o módulo financeiro e a
+alocação de instrutores e horários.
 
-## Empresa
+**O problema:** a academia enfrenta duas dores centrais de negócio.
 
-**Nome:** Academia Vértice Fit (empresa fictícia).
-
-**Ramo de atuação:** academia de musculação e funcional, com sistema de gestão
-que registra check-in, frequência e plano dos alunos, além de controle de
-estoque de suplementos e equipamentos.
-
-## O problema
-
-A Academia Vértice Fit enfrenta duas dores centrais de negócio que o projeto
-pretende resolver ao longo das quatro disciplinas:
-
-1. **Alta evasão de alunos (churn).** A academia não consegue prever quais
-   alunos estão prestes a cancelar o plano, perdendo receita recorrente sem
-   tempo de agir.
+1. **Alta evasão de alunos (churn).** Não há como prever quais alunos estão
+   prestes a cancelar o plano, e a receita recorrente se perde sem tempo de
+   agir. A evasão apurada na base analisada é de 27,81%.
 2. **Ineficiência operacional.** Má alocação de horários e instrutores nos
-   períodos de pico, e custos elevados na reposição de suplementos e
-   equipamentos junto a fornecedores.
+   períodos de pico, com 31,30% de subutilização da grade, e custo elevado na
+   reposição de estoque junto a fornecedores.
 
-## Abordagem por disciplina
+Caracterização completa e diagnóstico em
+[`01-empresa-e-problema/`](01-empresa-e-problema).
 
-O grupo utilizará:
+## Objetivo
+
+Reduzir a evasão de alunos e a ineficiência operacional da Academia Vértice
+Fit, sustentando cada decisão em dado apurado, em modelo matemático
+reproduzível e em tratamento de dados pessoais conforme a LGPD.
+
+## Disciplinas integradas
 
 | Disciplina | Papel no projeto | Entrega neste repositório |
 |------------|------------------|---------------------------|
-| Gestão de Projetos | Planejar e documentar formalmente a iniciativa | Não publicada |
-| Análise de Dados (Python) | Identificar os fatores ligados ao churn a partir de dados de frequência e uso dos alunos | [`disciplina-2-analise-de-dados/`](disciplina-2-analise-de-dados) |
-| Segurança da Informação | Mapear riscos e adequar o tratamento de dados pessoais e de saúde à LGPD | [`disciplina-3-seguranca-da-informacao/`](disciplina-3-seguranca-da-informacao) |
-| Pesquisa Operacional | Maximizar o lucro na alocação de horários e instrutores e minimizar o custo de reposição junto aos fornecedores | [`disciplina-4-pesquisa-operacional/`](disciplina-4-pesquisa-operacional) |
+| Gestão de Projetos | Planejar e documentar formalmente a iniciativa: abertura, EAP, cronograma, RACI, riscos e custos | [`02-gestao-de-projetos/`](02-gestao-de-projetos), a publicar |
+| Análise de Dados | Identificar os fatores ligados ao churn a partir da frequência e do uso do aplicativo, com evidência estatística | [`03-analise-de-dados/`](03-analise-de-dados) |
+| Segurança da Informação | Mapear ameaças pela Matriz GUT, definir políticas de IAM sob Zero Trust e adequar o tratamento de dados à LGPD | [`04-seguranca-da-informacao/`](04-seguranca-da-informacao) |
+| Pesquisa Operacional | Maximizar o lucro na alocação de horários e instrutores e minimizar o custo de reposição de estoque | [`05-pesquisa-operacional/`](05-pesquisa-operacional) |
+
+As entregas se encadeiam sem acoplamento de código: a Pesquisa Operacional
+consome os indicadores publicados pela Análise de Dados como parâmetros
+declarados em seu próprio arquivo de cenário, e a Segurança da Informação
+define as obrigações de acesso e de proteção que os dados usados pelas outras
+duas disciplinas carregam.
+
+## Estrutura do repositório
+
+| Pasta | Conteúdo |
+|-------|----------|
+| [`00-documentacao/`](00-documentacao) | Versão pública e anonimizada do Documento Final, se a equipe optar por mantê-la |
+| [`01-empresa-e-problema/`](01-empresa-e-problema) | Caracterização da empresa, requisitos e diagnóstico |
+| [`02-gestao-de-projetos/`](02-gestao-de-projetos) | Planejamento e documentos de gestão |
+| [`03-analise-de-dados/`](03-analise-de-dados) | Base, pipeline, notebook, gráficos e resultados |
+| [`04-seguranca-da-informacao/`](04-seguranca-da-informacao) | Matriz GUT, políticas de IAM, RoPA e análise crítica |
+| [`05-pesquisa-operacional/`](05-pesquisa-operacional) | Cenário econômico, modelos, notebook e resultados |
+| [`06-evidencias/`](06-evidencias) | Evidências técnicas, sem dados pessoais |
+| [`07-video/`](07-video) | Roteiro e link do vídeo não listado |
+| [`08-referencias/`](08-referencias) | Fontes consultadas |
 
 Cada diretório de entrega é autocontido em execução: código, dados, relatórios e
-instruções próprios, sem importação de código entre disciplinas. A Disciplina 4
-consome os indicadores publicados pela Disciplina 2 como parâmetros declarados
-em seu próprio arquivo de cenário, e não por acoplamento de módulos.
+instruções próprios.
 
-## Disciplina 2: Análise de Dados
+## Como executar
 
-Pipeline analítico em Python que transforma a extração bruta do sistema de
-gestão em indicadores de negócio, evidência estatística e artefatos visuais,
-com trilha de auditoria de cada tratamento aplicado aos dados. Documentação
-completa em
-[`disciplina-2-analise-de-dados/README.md`](disciplina-2-analise-de-dados/README.md).
+Requer **Python 3.12**. Cada disciplina de código declara suas próprias
+dependências em `requirements.txt` e é executada a partir da própria pasta.
 
-Execução local:
+Análise de Dados:
 
 ```bash
-cd disciplina-2-analise-de-dados
+cd 03-analise-de-dados
 pip install -r requirements.txt
 python main.py
 ```
 
-Execução no Google Colab, sem instalação local e sem envio manual de arquivos.
-A primeira célula do notebook obtém o repositório e prepara o ambiente:
-
-[Abrir `D2_Analise_Dados.ipynb` no Colab](https://colab.research.google.com/github/warlyson30/projeto-gestao-sistemas/blob/main/disciplina-2-analise-de-dados/notebooks/D2_Analise_Dados.ipynb)
-
-## Disciplina 3: Segurança da Informação
-
-Estudo de Segurança da Informação sobre a arquitetura descrita neste
-repositório, na perspectiva da equipe de Blue Team e SecOps do projeto: 20
-ameaças classificadas pela Matriz GUT a partir do OWASP Top 10:2021 e do
-catálogo CVE/NVD, 20 políticas de Identidade e Acesso sob o princípio de
-Confiança Zero, e um Registro das Atividades de Tratamento com 21 itens
-associados à LGPD. Documentação completa em
-[`disciplina-3-seguranca-da-informacao/README.md`](disciplina-3-seguranca-da-informacao/README.md).
-
-A maior nota da Matriz GUT, 125, ficou com o Controle de Acesso Quebrado
-(A01:2021) no painel administrativo, tratado com RBAC verificado no servidor a
-cada requisição. As políticas e o RoPA deste módulo são a base de proteção de
-dados que a Disciplina 4 respeita ao otimizar horários, instrutores e estoque.
-
-Entrega principal:
-
-- [Documento da Disciplina 3, versão pública](disciplina-3-seguranca-da-informacao/disciplina-3-seguranca-da-informacao-versao-publica.pdf)
-
-## Disciplina 4: Pesquisa Operacional
-
-Cenário econômico da rede construído sobre os indicadores apurados na
-Disciplina 2, e dois modelos de programação linear inteira resolvidos sobre
-ele: um de maximização, que aloca a grade de aulas coletivas e o banco de horas
-de instrutores, e um de minimização, que distribui a compra mensal de
-suplementos entre fornecedores. Inclui análise de sensibilidade, preços de
-sombra e comparação entre três estados econômicos. Documentação completa em
-[`disciplina-4-pesquisa-operacional/README.md`](disciplina-4-pesquisa-operacional/README.md).
-
-Entregas principais:
-
-- [Cenário econômico](disciplina-4-pesquisa-operacional/reports/cenario_economico.md)
-- [Resultado da otimização](disciplina-4-pesquisa-operacional/reports/resultado_otimizacao.md)
-
-Execução local:
+Pesquisa Operacional:
 
 ```bash
-cd disciplina-4-pesquisa-operacional
+cd 05-pesquisa-operacional
 pip install -r requirements.txt
 python main.py
 ```
 
-[Abrir `D4_Pesquisa_Operacional.ipynb` no Colab](https://colab.research.google.com/github/warlyson30/projeto-gestao-sistemas/blob/main/disciplina-4-pesquisa-operacional/notebooks/D4_Pesquisa_Operacional.ipynb)
+Os testes automatizados das duas disciplinas rodam no GitHub Actions a cada
+push, e podem ser executados localmente com `pytest` dentro de cada pasta.
+
+## Notebooks e dependências
+
+Os dois notebooks rodam no Google Colab sem instalação local e sem envio manual
+de arquivos: a primeira célula clona este repositório e prepara o ambiente,
+instalando o que o `requirements.txt` da respectiva pasta declara.
+
+| Notebook | Dependências principais | Abrir |
+|----------|------------------------|-------|
+| `D2_Analise_Dados.ipynb` | pandas, numpy, scipy, matplotlib, seaborn | [Colab](https://colab.research.google.com/github/warlyson30/projeto-gestao-sistemas/blob/main2/03-analise-de-dados/notebooks/D2_Analise_Dados.ipynb) |
+| `D4_Pesquisa_Operacional.ipynb` | pulp, pandas, numpy | [Colab](https://colab.research.google.com/github/warlyson30/projeto-gestao-sistemas/blob/main2/05-pesquisa-operacional/notebooks/D4_Pesquisa_Operacional.ipynb) |
+
+As versões exatas estão em
+[`03-analise-de-dados/requirements.txt`](03-analise-de-dados/requirements.txt) e
+[`05-pesquisa-operacional/requirements.txt`](05-pesquisa-operacional/requirements.txt).
+
+## Vídeo
+
+A publicar em [`07-video/`](07-video), no YouTube como **não listado**, sem
+nomes completos ou RA na apresentação.
+
+## Privacidade
+
+Este repositório é público e não contém nomes completos, RA ou outros dados
+pessoais dos integrantes. A identificação acadêmica consta somente no Documento
+Final entregue ao professor. O documento da Disciplina de Segurança da
+Informação publicado aqui é a versão anonimizada, com a capa sem a identificação
+nominal do grupo.
 
 ## Licença
 

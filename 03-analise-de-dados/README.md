@@ -25,7 +25,7 @@ Objetivos SMART declarados no TAP e rastreados por este pipeline:
 ## Arquitetura
 
 ```
-disciplina-2-analise-de-dados/
+03-analise-de-dados/
 ├── config/
 │   └── settings.py              Configuracao central: regras de negocio,
 │                                objetivos SMART, parametros de ETL,
