@@ -36,7 +36,7 @@ reproduzível e em tratamento de dados pessoais conforme a LGPD.
 
 | Disciplina | Papel no projeto | Entrega neste repositório |
 |------------|------------------|---------------------------|
-| Gestão de Projetos | Planejar e documentar formalmente a iniciativa: abertura, EAP, cronograma, RACI, riscos e custos | [`02-gestao-de-projetos/`](02-gestao-de-projetos), a publicar |
+| Gestão de Projetos | Planejar e documentar formalmente a iniciativa: abertura, EAP, cronograma, RACI, riscos e custos | [`02-gestao-de-projetos/`](02-gestao-de-projetos) |
 | Análise de Dados | Identificar os fatores ligados ao churn a partir da frequência e do uso do aplicativo, com evidência estatística | [`03-analise-de-dados/`](03-analise-de-dados) |
 | Segurança da Informação | Mapear ameaças pela Matriz GUT, definir políticas de IAM sob Zero Trust e adequar o tratamento de dados à LGPD | [`04-seguranca-da-informacao/`](04-seguranca-da-informacao) |
 | Pesquisa Operacional | Maximizar o lucro na alocação de horários e instrutores e minimizar o custo de reposição de estoque | [`05-pesquisa-operacional/`](05-pesquisa-operacional) |

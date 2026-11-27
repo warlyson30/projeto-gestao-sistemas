@@ -3,24 +3,32 @@
 Planejamento formal da iniciativa: abertura, escopo, cronograma,
 responsabilidades, riscos e custos.
 
-## O que entra nesta pasta
+## Conteudo desta pasta
 
-| Artefato | Situacao |
-|----------|----------|
-| `termo-de-abertura.pdf` | A publicar |
-| `eap.png` | A publicar |
-| `cronograma-gantt.xlsx` | A publicar |
-| `matriz-raci.xlsx` | A publicar |
-| `riscos.xlsx` | A publicar |
-| `custos.xlsx` | A publicar |
+| Artefato | Descricao |
+|----------|-----------|
+| `1 - tap.pdf` | Termo de Abertura do Projeto, origem dos objetivos especificos OE-01 a OE-04 |
+| `2 - eap.pdf` | Estrutura Analitica do Projeto, em sete frentes de trabalho |
+| `3 - cronograma gantt.pdf` | Cronograma do projeto em formato Gantt |
+| `4 - matriz raci.pdf` | Matriz RACI, atribuida por papel e por disciplina |
+| `5 - custos.pdf` | Estimativa de custos |
+| `6 - riscos.pdf` | Registro de riscos |
 
-## Situacao atual
+A numeracao dos arquivos segue a ordem de apresentacao no video do projeto.
 
-A entrega da Disciplina 1 ainda nao foi publicada neste repositorio. O Termo de
-Abertura do Projeto ja e citado pelas outras disciplinas como origem dos
-objetivos especificos OE-01 a OE-04, entre eles a ocupacao da grade declarada
-como insumo direto do modelo de programacao linear da Pesquisa Operacional.
+## Relacao com as demais disciplinas
 
-Ao publicar, incluir os modelos editaveis, planilhas e fontes dos diagramas, e
-nao apenas capturas de tela, e conferir que nenhum arquivo traga nome completo,
-RA ou outro dado pessoal dos integrantes.
+O Termo de Abertura e citado pelas outras disciplinas como origem dos
+objetivos OE-01 a OE-04, entre eles a ocupacao da grade declarada como insumo
+direto do modelo de programacao linear da Pesquisa Operacional.
+
+## Limites desta publicacao
+
+Os arquivos estao em PDF, o formato de entrega. As fontes editaveis, como as
+planilhas de cronograma, riscos e custos e o diagrama da EAP, nao fazem parte
+do repositorio, e a EAP e uma imagem. Quem precisar alterar um desses
+documentos parte do PDF, nao de um arquivo de origem.
+
+Os seis PDFs foram conferidos antes da publicacao e nenhum contem nome
+completo, RA ou outro dado pessoal dos integrantes, conforme a norma de
+privacidade da disciplina.
