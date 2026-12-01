@@ -96,8 +96,8 @@ instalando o que o `requirements.txt` da respectiva pasta declara.
 
 | Notebook | Dependências principais | Abrir |
 |----------|------------------------|-------|
-| `D2_Analise_Dados.ipynb` | pandas, numpy, scipy, matplotlib, seaborn | [Colab](https://colab.research.google.com/github/warlyson30/projeto-gestao-sistemas/blob/main2/03-analise-de-dados/notebooks/D2_Analise_Dados.ipynb) |
-| `D4_Pesquisa_Operacional.ipynb` | pulp, pandas, numpy | [Colab](https://colab.research.google.com/github/warlyson30/projeto-gestao-sistemas/blob/main2/05-pesquisa-operacional/notebooks/D4_Pesquisa_Operacional.ipynb) |
+| `D2_Analise_Dados.ipynb` | pandas, numpy, scipy, matplotlib, seaborn | [Colab](https://colab.research.google.com/github/warlyson30/projeto-gestao-sistemas/blob/main/03-analise-de-dados/notebooks/D2_Analise_Dados.ipynb) |
+| `D4_Pesquisa_Operacional.ipynb` | pulp, pandas, numpy | [Colab](https://colab.research.google.com/github/warlyson30/projeto-gestao-sistemas/blob/main/05-pesquisa-operacional/notebooks/D4_Pesquisa_Operacional.ipynb) |
 
 As versões exatas estão em
 [`03-analise-de-dados/requirements.txt`](03-analise-de-dados/requirements.txt) e
